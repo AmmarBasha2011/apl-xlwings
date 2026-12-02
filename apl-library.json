@@ -1,0 +1,20 @@
+{
+  "name": "xlwings",
+  "package": "xlwings",
+  "version": "1.0.0",
+  "title": "مكتبة xlwings — أتمتة إكسل من بايثون للغة APL",
+  "description": "أتمتة إكسل من بايثون. كلمات عربية للغة APL تلف حزمة xlwings.",
+  "entry": "xlwings_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xlwings"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xlwings"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xlwings"
+}
